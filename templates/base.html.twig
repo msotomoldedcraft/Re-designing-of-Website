@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>{% block title %}Welcome!{% endblock %}</title>
+
+    <link rel="icon" href="data:image/svg+xml,
+    <svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'>
+        <text y='1.2em' font-size='96'>⚫️</text>
+    </svg>">
+
+    {% block stylesheets %}
+        {# Foundation CSS #}
+        <link rel="stylesheet" href="{{ asset('css/foundation.min.css') }}">
+
+        {# Your Global CSS #}
+        <link rel="stylesheet" href="{{ asset('css/global.css') }}">
+    {% endblock %}
+</head>
+
+<body>
+
+    {# HEADER PARTIAL #}
+    {% include 'partials/header.html.twig' %}
+
+    {# MAIN CONTENT #}
+    {% block body %}{% endblock %}
+
+    {# FOOTER PARTIAL #}
+    {% include 'partials/footer.html.twig' %}
+
+    {% block javascripts %}
+        {# jQuery (required by Foundation older versions) #}
+        <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+        {# Foundation JS #}
+        <script src="{{ asset('js/foundation.min.js') }}"></script>
+
+        {# Initialize Foundation #}
+        <script>
+            $(document).ready(function () {
+                $(document).foundation();
+            });
+        </script>
+
+        {# Your Global JS (optional) #}
+        {# <script src="{{ asset('js/global.js') }}"></script> #}
+    {% endblock %}
+
+</body>
+</html>

@@ -1,0 +1,416 @@
+/* reset layout */
+.row {
+    margin: 0;
+    max-width: 100%;
+}
+
+.columns {
+    padding: 0;
+}
+
+/* sections base */
+.timeline-section,
+.strengths-section,
+.vm-section {
+    min-height: 100vh;
+    width: 100%;
+    overflow: hidden;
+}
+
+/* year buttons */
+.year-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    flex-wrap: wrap;
+    margin-bottom: 40px;
+}
+
+.year-buttons button {
+    padding: 10px 30px;
+    border-radius: 25px;
+    background: rgba(139, 90, 43, 0.15);
+    border: 1px solid #8b5a2b;
+    color: #5a3a1c;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.year-buttons button:hover {
+    background: rgba(139, 90, 43, 0.3);
+    transform: translateY(-2px);
+}
+
+.year-buttons button.active {
+    background: #8b5a2b;
+    color: #fff;
+}
+
+/* timeline section */
+.timeline-section {
+    background: url("../images/timelinebg.png") no-repeat center center;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.timeline-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    width: 100%;
+    padding: 0 60px;
+}
+
+.timeline-left {
+    flex: 0 0 350px;
+    display: flex;
+    justify-content: center;
+}
+
+.timeline-img {
+    width: 100%;
+    max-width: 350px;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 50%;
+    box-shadow: 0 10px 25px #684f2b36;
+}
+
+.timeline-right {
+    flex: 1;
+    margin: 0 50px;
+    max-width: 100%;
+}
+
+.timeline-right h2 {
+    font-size: 32px;
+    color: #5a3a1c;
+    margin-bottom: 10px;
+}
+
+.timeline-right p {
+    font-size: 20px;
+    line-height: 1.5;
+    text-align: justify;
+    color: #333;
+}
+
+/* fade */
+.timeline-left,
+.timeline-right {
+    transition: opacity 0.5s ease;
+    opacity: 1;
+}
+
+.fade-out {
+    opacity: 0;
+}
+
+.fade-in {
+    opacity: 1;
+}
+
+/* strengths section */
+.strengths-section {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-top: 60px;
+    overflow: hidden;
+}
+
+.strengths-section::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: url("../images/strengthbg.png") no-repeat center center;
+    background-size: cover;
+    opacity: 0.8;
+    z-index: 0;
+}
+
+.strengths-section > * {
+    position: relative;
+    z-index: 1;
+}
+
+.strengths-section h2 {
+    text-align: center;
+    font-size: 40px;
+    color: #423E3B;
+    margin-bottom: 40px;
+}
+
+.strengths-section h3 {
+    color: #42403b;
+    font-size: 30px;
+    line-height: 1.5;
+    margin-bottom: 10px;
+}
+
+.strength-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    width: 100%;
+    padding: 0 60px 40px;
+}
+
+.strength-image {
+    flex: 0 0 250px;
+    display: flex;
+    justify-content: center;
+}
+
+.strength-img {
+    width: 100%;
+    max-width: 250px;
+    height: 250px;
+    object-fit: cover;
+}
+
+.strength-text {
+    flex: 1;
+}
+
+.strength-text p {
+    font-size: 25px;
+    line-height: 1.5;
+    text-align: justify;
+    color: #fff;
+}
+
+/* vm section */
+.vm-section {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.vm-section::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: url("../images/mvbg.png") no-repeat center center;
+    background-size: cover;
+    z-index: 0;
+}
+
+.vm-section::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: #79633c8c;
+    z-index: 1;
+}
+
+.vm-section > * {
+    position: relative;
+    z-index: 2;
+}
+
+.vm-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    width: 100%;
+    padding: 0 60px 40px;
+}
+
+.vm-image {
+    flex: 0 0 250px;
+    display: flex;
+    justify-content: center;
+}
+
+.vm-image img {
+    width: 100%;
+    max-width: 250px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.vm-text {
+    flex: 1;
+}
+
+.vm-text h3 {
+    font-size: 35px;
+    color: #42403b;
+    margin-bottom: 10px;
+}
+
+.vm-text p {
+    font-size: 25px;
+    line-height: 1.5;
+    text-align: justify;
+    color: #fff;
+}
+
+/* tablet */
+@media (max-width: 768px) {
+
+    .timeline-section,
+    .strengths-section,
+    .vm-section {
+        min-height: auto;
+        padding: 60px 0;
+    }
+
+    .year-buttons {
+        gap: 20px;
+    }
+
+    .year-buttons button {
+        padding: 8px 20px;
+        font-size: 14px;
+    }
+
+    .timeline-wrapper {
+        padding: 0 30px;
+        gap: 25px;
+    }
+
+    .timeline-left {
+        flex: 0 0 250px;
+    }
+
+    .timeline-img {
+        max-width: 250px;
+        height: 250px;
+    }
+
+    .timeline-right h2 {
+        font-size: 26px;
+    }
+
+    .timeline-right p {
+        font-size: 16px;
+    }
+
+    .strengths-section h2 {
+        font-size: 32px;
+    }
+
+    .strengths-section h3 {
+        font-size: 24px;
+    }
+
+    .strength-wrapper {
+        padding: 0 30px 30px;
+        gap: 25px;
+    }
+
+    .strength-img {
+        max-width: 200px;
+        height: 200px;
+    }
+
+    .strength-text p {
+        font-size: 18px;
+    }
+
+    .vm-wrapper {
+        padding: 0 30px 30px;
+        gap: 25px;
+    }
+
+    .vm-image img {
+        max-width: 200px;
+        height: 200px;
+    }
+
+    .vm-text h3 {
+        font-size: 28px;
+    }
+
+    .vm-text p {
+        font-size: 18px;
+    }
+}
+
+/* mobile */
+@media (max-width: 430px) {
+
+    .timeline-section,
+    .strengths-section,
+    .vm-section {
+        padding: 40px 0;
+    }
+
+    .year-buttons {
+        gap: 10px;
+    }
+
+    .year-buttons button {
+        padding: 6px 15px;
+        font-size: 12px;
+    }
+
+    .timeline-wrapper {
+        flex-direction: column;
+        padding: 0 20px;
+        text-align: center;
+    }
+
+    .timeline-img {
+        max-width: 200px;
+        height: 200px;
+    }
+
+    .timeline-right h2 {
+        font-size: 20px;
+    }
+
+    .timeline-right p {
+        font-size: 14px;
+        text-align: center;
+    }
+
+    .strengths-section h2 {
+        font-size: 26px;
+    }
+
+    .strength-wrapper {
+        flex-direction: column;
+        padding: 0 20px 20px;
+        text-align: center;
+    }
+
+    .strength-img {
+        max-width: 180px;
+        height: 180px;
+    }
+
+    .strength-text p {
+        font-size: 15px;
+        text-align: center;
+    }
+
+    .vm-wrapper {
+        flex-direction: column;
+        padding: 0 20px 20px;
+        text-align: center;
+    }
+
+    .vm-image img {
+        max-width: 180px;
+        height: 180px;
+    }
+
+    .vm-text h3 {
+        font-size: 22px;
+    }
+
+    .vm-text p {
+        font-size: 15px;
+        text-align: center;
+    }
+}

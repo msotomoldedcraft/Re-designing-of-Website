@@ -1,0 +1,163 @@
+{% extends 'base.html.twig' %}
+
+{% block stylesheets %}
+    {{ parent() }}
+    <link rel="stylesheet" href="{{ asset('css/product.css') }}">
+{% endblock %}
+
+{% block title %}Products | CocoPure Solutions{% endblock %}
+
+{% block body %}    
+
+<section class="products-section">
+
+     {# BLOCK 1 #}
+    <div class="product-block block-1">
+
+        <div class="row">
+            <div class="columns small-12 text-center">
+                <h1>Our Products</h1>
+            </div>
+        </div>
+
+        <div class="product-row">
+
+             {# PRODUCT 1 #}
+            <div class="columns small-12 medium-6">
+                <div class="product-wrapper">
+                    <div class="product-text">
+                        <h3>CRUDE COCONUT OIL</h3>
+                        <p>
+                            Dark brown liquid oil extracted from dried coconut meat
+                            (copra) through expeller press method. It it then further
+                            process for refining through various methods such as physical
+                            or chemical approach, to be called RBD-CNO (Refined Bleach & Deodorized Coconut Oil).
+                        </p>
+                        <p>
+                            <strong>Applications:</strong> Refining (food application & consumption),
+                            Methylester (surfactant & biodiesel usage).
+                        </p>
+                    </div>
+                    <div class="product-image">
+                        <img src="{{ asset('images/product1.png') }}" alt="Product 1">
+                    </div>
+                </div>
+            </div>
+
+             {# PRODUCT 2 #}
+            <div class="columns small-12 medium-6">
+                <div class="product-wrapper reverse">
+                    <div class="product-image">
+                        <img src="{{ asset('images/product2.png') }}" alt="Product 2">
+                    </div>
+                    <div class="product-text">
+                        <h3>ORGANIC RBD COCONUT OIL</h3>
+                        <p>
+                            Having similar properties with the conventional
+                            RBD coconut oil, but with out the influence of
+                            inorganic fertilizers and pesticides. A stringent
+                            monitoring on the farmers that consolidate these
+                            produce for this certain market, with some corporate
+                            social responsibility on the side alon the way.
+                        </p>
+                        <p>
+                            <strong>Applications:</strong>Frying, sauteing,
+                            coffee creamer, energy booster, skin moisturizer, massage oil.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+     {# BLOCK 2 #}
+    <div class="product-block block-2">
+
+        <div class="product-row">
+
+             {# PRODUCT 3 #}
+            <div class="columns small-12 medium-6">
+                <div class="product-wrapper">
+                    <div class="product-text">
+                        <h3>RBD COCONUT OIL</h3>
+                        <p>
+                            The refined form of the crude coconut oil at its
+                            finest with a choice of Physically Processed and Chemically
+                            Processed RBD, with its own respective benefits when it comes
+                            to the product application.
+                        </p>
+                        <p>
+                            <strong>Applications:</strong> Frying, sauteing, coffee creamer, energy booster,
+                            skin moisturizer, massage oil.
+                        </p>
+                    </div>
+                    <div class="product-image">
+                        <img src="{{ asset('images/product3.png') }}" alt="Product 3">
+                    </div>
+                </div>
+            </div>
+
+             {# PRODUCT 4 #}
+            <div class="columns small-12 medium-6">
+                <div class="product-wrapper reverse">
+                    <div class="product-image">
+                        <img src="{{ asset('images/product4.png') }}" alt="Product 4">
+                    </div>
+                    <div class="product-text">
+                        <h3>COCO MONOETHANOLAMIDE</h3>
+                        <p>
+                            A coconut oil derived alkanolamide under
+                            the nonionic surfactant category in flake form.
+                            This product is most sought for by the home care
+                            industry for its cleaning power and high foam-ability.
+                        </p>
+                        <p><strong>Applications:</strong> Soap, shampoo, detergent powders.</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+     {# BLOCK 3 #}
+    <div class="product-block block-3">
+
+        <div class="product-row">
+
+             {# PRODUCT 5 #}
+            <div class="columns small-12 medium-6">
+                <div class="product-wrapper">
+                    <div class="product-text">
+                        <h3>COCO DIETHANOLAMIDE</h3>
+                        <p>
+                            A coconut oil derived alkanolamide under the nonionic
+                            surfactant category in liquid form. This product is ideal
+                            to promote thicker viscosity, increase in foamability and
+                            improved cleaning power.
+                        </p>
+                        <p><strong>Applications:</strong> Hand wash, body gel, liquid detergents.</p>
+
+                        <h3>COCO METHYLESTER</h3>
+                        <p>
+                            is a triglyceride derived from coconut converted
+                            through the process of esterification. CME is a methyl
+                            ester rich in Lauric acid with good amount of capric
+                            and caprylic acid. This biodegradable chemical is one
+                            of the best intermediary base for nonionic and anionic
+                            surfactants today.
+                        </p>
+                        <p><strong>Applications:</strong> Biodiesel, surfactants, green solvents, lubricants.</p>
+                    </div>
+                    <div class="product-image">
+                        <img src="{{ asset('images/product5.png') }}" alt="Product 5">
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+</section>
+
+{% endblock %}

@@ -1,0 +1,84 @@
+{% extends 'base.html.twig' %}
+
+{% block stylesheets %}
+    {{ parent() }}
+    <link rel="stylesheet" href="{{ asset('css/contact.css') }}">
+{% endblock %}
+
+{% block title %}Contact Us | CocoPure Solutions{% endblock %}
+
+{% block body %}
+
+<section class="contact-section">
+
+    <div class="row">
+
+        {#  LEFT SIDE: FORM  #}
+        <div class="columns small-12 medium-6">
+
+            <div class="contact-form-wrapper">
+
+                <h2>Sign Up</h2>
+                <p class="subtext">Create a login</p>
+
+                <form>
+
+                     {# NAME  #}
+                    <div class="input-group">
+                        <span class="icon">👤</span>
+                        <input type="text" placeholder="Enter your name">
+                    </div>
+
+                     {# EMAIL  #}
+                    <div class="input-group">
+                        <span class="icon">📧</span>
+                        <input type="email" placeholder="Enter Email Address">
+                    </div>
+
+                     {# PHONE #}
+                    <div class="input-group">
+                        <span class="icon">📱</span>
+                        <input type="text" placeholder="Contact Number">
+                    </div>
+
+                     {# MESSAGE #}
+                    <div class="input-group textarea-group">
+                        <span class="icon">✉️</span>
+                        <textarea placeholder="Type a message"></textarea>
+                    </div>
+
+                     {# BUTTON #}
+                    <button type="submit" class="submit-btn">
+                        Submit
+                    </button>
+
+                </form>
+
+            </div>
+        </div>
+
+        {#  RIGHT SIDE: INFO  #}
+        <div class="columns small-12 medium-6">
+
+            <div class="contact-info">
+
+                <h2>Let's Talk!</h2>
+
+                <p><strong>Ph No.:</strong> +63 2 370 74849499423887</p>
+                <p><strong>US No.:</strong> 949 942 3887</p>
+                <p><strong>Email:</strong> info@cocopuresolutions.com</p>
+                <p>
+                    <strong>Address:</strong><br>
+                    18952 MacArthur Blvd. Ste. 100-126<br>
+                    Irvine, CA. 92612 United States
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+{% endblock %}

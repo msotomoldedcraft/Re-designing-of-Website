@@ -1,0 +1,45 @@
+<header class="site-header">
+
+<div class="logo-wrapper">
+    <a href="{{ path('home') }}" class="logo-link">
+        <img src="{{ asset('images/logo.png') }}" alt="Cocopure Solutions" class="logo-img">
+    </a>
+</div>
+
+<nav class="nav-wrapper">
+    <ul class="nav-menu">
+
+        {% set currentRoute = app.request.get('_route') %}
+
+        <li>
+            <a href="{{ path('home') }}"
+               class="nav-link {{ currentRoute == 'home' ? 'active' : '' }}">
+                HOME
+            </a>
+        </li>
+
+        <li>
+            <a href="{{ path('about_us') }}"
+               class="nav-link {{ currentRoute == 'about_us' ? 'active' : '' }}">
+                ABOUT US
+            </a>
+        </li>
+
+        <li>
+            <a href="{{ path('products') }}"
+               class="nav-link {{ currentRoute == 'products' ? 'active' : '' }}">
+                PRODUCTS
+            </a>
+        </li>
+
+        <li>
+            <a href="{{ path('contact') }}"
+               class="nav-link {{ currentRoute == 'contact' ? 'active' : '' }}">
+                CONTACT
+            </a>
+        </li>
+
+    </ul>
+</nav>
+
+</header>

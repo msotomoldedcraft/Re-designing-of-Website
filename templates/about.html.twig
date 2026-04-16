@@ -1,0 +1,169 @@
+{% extends 'base.html.twig' %}
+
+{% block stylesheets %}
+    {{ parent() }}
+    <link rel="stylesheet" href="{{ asset('css/about.css') }}">
+{% endblock %}
+
+{% block title %}About Us | CocoPure Solutions{% endblock %}
+
+{% block body %}
+
+<div class="about-page">
+
+    {# TIMELINE SECTION #}
+    <section class="timeline-section">
+
+        <div class="row">
+            <div class="columns small-12 text-center">
+                <div class="year-buttons">
+                    <button data-year="2013" class="active">2013</button>
+                    <button data-year="2015">2015</button>
+                    <button data-year="2016">2016</button>
+                    <button data-year="2018">2018</button>
+                    <button data-year="2021">2021</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="row">
+
+            <div class="columns small-12">
+
+                <div class="timeline-wrapper">
+
+                    {# LEFT IMAGE #}
+                    <div class="timeline-left">
+                        <img id="timeline-img" class="timeline-img" src="" alt="Timeline Image">
+                    </div>
+
+                    {# RIGHT TEXT #}
+                    <div class="timeline-right">
+                        <h2 id="timeline-title"></h2>
+                        <p id="timeline-description"></p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    {# STRENGTHS SECTION #}
+    <section class="strengths-section">
+
+        <div class="row">
+            <div class="columns small-12 text-center">
+                <h2>OUR STRENGTHS</h2>
+            </div>
+        </div>
+
+        {# ROW 1 #}
+        <div class="columns small-12 medium-6">
+            <div class="strength-wrapper">
+
+                {# LEFT: TEXT #}
+                <div class="strength-text">
+                    <h3>GLOBAL REACH</h3>
+                    <p>
+                        Currently working with a logistic company competitive enough to boost and
+                        guarantee partners with on-time deliveries around the globe without limits.
+                    </p>
+                </div>
+
+                {# RIGHT: IMAGE #}
+                <div class="strength-image">
+                    <img class="strength-img" src="{{ asset('images/global.png') }}" alt="Global Reach">
+                </div>
+            </div>
+        </div>
+
+        {# ROW 2 (REVERSED) #}
+        <div class="columns small-12 medium-6">
+            <div class="strength-wrapper reverse">
+
+                {# LEFT: IMAGE #}
+                <div class="strength-image">
+                    <img class="strength-img" src="{{ asset('images/efficiency.png') }}" alt="Efficiency">
+                </div>
+
+                {# RIGHT: TEXT #}
+                <div class="strength-text">
+                    <h3>EFFICIENCY</h3>
+                    <p>
+                        Our staff are well verse on the importance of our partners
+                        giving us the edge to be as fast and productive as we can be,
+                        having the goal in mind as the "preffered supplier". Technicalities-
+                        As one of our core values is continues growth, our company and its staff's
+                        most favorite task is knowing the technicality of each product we carry.
+                        The knowledge of the products characteriestic, from production to application
+                        and how we can share these to our partners to keep their own products evolving
+                        to perfection.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+
+    {# MISSION VISION SECTION #}
+    <section class="vm-section">
+
+        {# ROW 1 (MISSION) #}
+        <div class="columns small-12 medium-6">
+            <div class="vm-wrapper">
+
+                {# LEFT: TEXT #}
+                <div class="vm-text">
+                    <h3>MISSION</h3>
+                    <p>
+                        We provide high-quality products while staying competitive and flexible for both
+                        small businesses and multinational companies. We believe in sharing knowledge and
+                        building strong partnerships for mutual success.
+                    </p>
+                </div>
+
+                {# RIGHT: IMAGE #}
+                <div class="vm-image">
+                    <img src="{{ asset('images/mission.png') }}" alt="Mission">
+                </div>
+
+            </div>
+        </div>
+
+        {# ROW 2 (VISION - REVERSED) #}
+        <div class="columns small-12 medium-6">
+            <div class="vm-wrapper reverse">
+
+                {# LEFT: IMAGE #}
+                <div class="vm-image">
+                    <img src="{{ asset('images/vision.png') }}" alt="Vision">
+                </div>
+
+                {# RIGHT: TEXT #}
+                <div class="vm-text">
+                    <h3>VISION</h3>
+                    <p>
+                        To reconnect with our roots in natural products and share them globally. We aim to
+                        become the most trusted partner by going the extra mile and supporting business success.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+
+    </section>
+
+</div>
+
+{% endblock %}
+
+
+{% block javascripts %}
+    {{ parent() }}
+    <script src="{{ asset('js/about.js') }}"></script>
+{% endblock %}

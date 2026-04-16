@@ -1,0 +1,32 @@
+/* home hero */
+.home-hero {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    background: url("../images/home.png") no-repeat center center;
+    background-size: cover;
+    opacity: .8;
+    z-index: -1;
+}
+
+/* tablet */
+@media (max-width: 768px) {
+
+    .home-hero {
+        background-position: center center;
+        background-size: cover;
+        height: 100vh;
+    }
+}
+
+/* mobile */
+@media (max-width: 430px) {
+
+    .home-hero {
+        height: 100dvh;
+        background-position: center top;
+        opacity: 0.9;
+    }
+}

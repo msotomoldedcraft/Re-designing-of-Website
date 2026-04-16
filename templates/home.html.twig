@@ -1,0 +1,12 @@
+{% extends 'base.html.twig' %}
+
+{% block stylesheets %}
+{{parent()}}
+<link rel="stylesheet" href="{{ asset('css/home.css') }}">
+{% endblock %}
+
+{% block title %}Home | CocoPure Solutions{% endblock %}
+
+{% block body %}
+<div class="home-hero"></div>
+{% endblock %}
